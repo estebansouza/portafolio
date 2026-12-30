@@ -5,6 +5,7 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts Reel out/reel-automatizaciones-2027.mp4",
+    "render:v2": "remotion render src/index.ts ReelV2 out/reel-automatizaciones-2027-v2.mp4",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
