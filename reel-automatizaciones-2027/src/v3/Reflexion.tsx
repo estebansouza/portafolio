@@ -26,9 +26,10 @@ export const Reflexion: React.FC<{duration: number}> = ({duration}) => {
         <div key={i} style={{position: 'absolute', left: 700 - i * 560, top: 1250 - i * 1050, width: 700, height: 700, borderRadius: 700, border: `3px solid ${C.lilac}`, opacity: 0.18, transform: `scale(${1 + (frame / duration) * (0.5 + i * 0.2)})`}} />
       ))}
       <AbsoluteFill style={{transform: `scale(${1 + (frame / duration) * 0.05})`, transformOrigin: '30% 50%'}}>
-        <div style={{position: 'absolute', left: 64, top: 300, fontSize: 100, lineHeight: 1.1, letterSpacing: -4, width: 960}}>
+        <div style={{position: 'absolute', left: 64, top: 250, fontSize: 100, lineHeight: 1.1, letterSpacing: -4, width: 960}}>
           <Rise delay={11}>Automatizar no</Rise>
-          <Rise delay={34}>significa reemplazar</Rise>
+          <Rise delay={34}>siempre significa</Rise>
+          <Rise delay={50}>reemplazar</Rise>
           <Big at={75} color={C.butter} line={C.red}>personas,</Big>
           <Rise delay={105}>sino aprovechar</Rise>
           <Rise delay={126}>mejor su</Rise>
