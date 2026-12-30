@@ -1,2 +1,5 @@
 node_modules/
 out/
+# grabaciones de voz: no se suben al repositorio
+audio/voz-*
+public/mezcla.wav

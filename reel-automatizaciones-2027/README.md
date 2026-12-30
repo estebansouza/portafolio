@@ -48,3 +48,16 @@ Código en `src/v2/`. La versión 1 queda sin cambios.
 | 0:23 – 0:27.5 | Automatizar no significa reemplazar personas, sino aprovechar mejor su tiempo. |
 | 0:27.5 – 0:31.3 | Este 2027, hacé que tu negocio trabaje de forma más inteligente. |
 | 0:31.3 – 0:35.5 | Si querés saber cómo, escribime. |
+
+---
+
+# Versión 3: con voz y sonido (39 s)
+
+```bash
+# 1) copiá tus grabaciones a audio/voz-1.mp3 (gancho) y audio/voz-2.mp3 (resto)
+npm run audio       # arma public/mezcla.wav (requiere python3, numpy y ffmpeg)
+npm run render:v3   # out/reel-automatizaciones-2027-v3.mp4
+```
+Las grabaciones y la mezcla **no se suben al repositorio** (`.gitignore`).
+La música y los efectos se sintetizan en `audio/mezclar.py`.
+Los cortes entre escenas están en `src/v3/timing.ts` y los momentos de cada animación en `src/v3/*.tsx`.
